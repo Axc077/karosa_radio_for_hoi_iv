@@ -1,0 +1,418 @@
+music_station = "kr_kaf"
+
+music = {
+    song = "kaf_abnormal"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_ai_ni_dekiru_koto_wa_mada_arukai"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_amaki_koe_zankyou"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_answer"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_asahi"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_bakudan"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_battou"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_erica"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_fukakai"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_furachina_kassai"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_globe"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_haru_wo_tatsu"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_himitsu_no_kotoba"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_hinadori"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_hisseiyo"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_hito_wo_kidoru"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_inochi_ni_kirawareteiru"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_itami_wo"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_ito"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_kaerimichi"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_kaikou"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_kajo"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_kako_wo_kurau"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_keshiki"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_konayuki"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_matane_ga_areba"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_mahou"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_majo"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_meru_no_tasogare"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_mikakunin_shoujo_shinkoukei"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_montage"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_moudoku_ga_osou"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_nihiru"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_oyasumi_nakikoe"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_quiz"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_re_heroines"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_samayoi"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_samidare"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_shin_en"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_shinde_shimatta_nodarouka"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_shinzou_to_karakuri"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_sore_wo_sekai_to_iun_dane"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_soshite_hana_ni_naru"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_tadoeba"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_tomadoi_telepathy"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_umi_ni_bakeru"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_utsukushiku_yami"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_wasurete_shimae"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_watashi_ronri"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_yakoubazu_nite"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_yomadoi_ko"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "kaf_yoru_ga_furiyamu_mae_ni"
+    
+    chance = {
+        factor = 1
+    }
+}
+

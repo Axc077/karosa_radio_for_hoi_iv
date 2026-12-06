@@ -1,0 +1,312 @@
+music = {
+    name = "kaf_abnormal"
+    file = "kaf/kaf_abnormal.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_ai_ni_dekiru_koto_wa_mada_arukai"
+    file = "kaf/kaf_ai_ni_dekiru_koto_wa_mada_arukai.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_amaki_koe_zankyou"
+    file = "kaf/kaf_amaki_koe_zankyou.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_answer"
+    file = "kaf/kaf_answer.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_asahi"
+    file = "kaf/kaf_asahi.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_bakudan"
+    file = "kaf/kaf_bakudan.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_battou"
+    file = "kaf/kaf_battou.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_erica"
+    file = "kaf/kaf_erica.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_fukakai"
+    file = "kaf/kaf_fukakai.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_furachina_kassai"
+    file = "kaf/kaf_furachina_kassai.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_globe"
+    file = "kaf/kaf_globe.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_haru_wo_tatsu"
+    file = "kaf/kaf_haru_wo_tatsu.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_himitsu_no_kotoba"
+    file = "kaf/kaf_himitsu_no_kotoba.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_hinadori"
+    file = "kaf/kaf_hinadori.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_hisseiyo"
+    file = "kaf/kaf_hisseiyo.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_hito_wo_kidoru"
+    file = "kaf/kaf_hito_wo_kidoru.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_inochi_ni_kirawareteiru"
+    file = "kaf/kaf_inochi_ni_kirawareteiru.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_itami_wo"
+    file = "kaf/kaf_itami_wo.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_ito"
+    file = "kaf/kaf_ito.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_kaerimichi"
+    file = "kaf/kaf_kaerimichi.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_kaikou"
+    file = "kaf/kaf_kaikou.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_kajo"
+    file = "kaf/kaf_kajo.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_kako_wo_kurau"
+    file = "kaf/kaf_kako_wo_kurau.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_keshiki"
+    file = "kaf/kaf_keshiki.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_konayuki"
+    file = "kaf/kaf_konayuki.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_matane_ga_areba"
+    file = "kaf/kaf_matane_ga_areba.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_mahou"
+    file = "kaf/kaf_mahou.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_majo"
+    file = "kaf/kaf_majo.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_meru_no_tasogare"
+    file = "kaf/kaf_meru_no_tasogare.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_mikakunin_shoujo_shinkoukei"
+    file = "kaf/kaf_mikakunin_shoujo_shinkoukei.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_montage"
+    file = "kaf/kaf_montage.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_moudoku_ga_osou"
+    file = "kaf/kaf_moudoku_ga_osou.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_nihiru"
+    file = "kaf/kaf_nihiru.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_oyasumi_nakikoe"
+    file = "kaf/kaf_oyasumi_nakikoe.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_quiz"
+    file = "kaf/kaf_quiz.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_re_heroines"
+    file = "kaf/kaf_re_heroines.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_samayoi"
+    file = "kaf/kaf_samayoi.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_samidare"
+    file = "kaf/kaf_samidare.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_shin_en"
+    file = "kaf/kaf_shin_en.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_shinde_shimatta_nodarouka"
+    file = "kaf/kaf_shinde_shimatta_nodarouka.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_shinzou_to_karakuri"
+    file = "kaf/kaf_shinzou_to_karakuri.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_sore_wo_sekai_to_iun_dane"
+    file = "kaf/kaf_sore_wo_sekai_to_iun_dane.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_soshite_hana_ni_naru"
+    file = "kaf/kaf_soshite_hana_ni_naru.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_tadoeba"
+    file = "kaf/kaf_tadoeba.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_tomadoi_telepathy"
+    file = "kaf/kaf_tomadoi_telepathy.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_umi_ni_bakeru"
+    file = "kaf/kaf_umi_ni_bakeru.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_utsukushiku_yami"
+    file = "kaf/kaf_utsukushiku_yami.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_wasurete_shimae"
+    file = "kaf/kaf_wasurete_shimae.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_watashi_ronri"
+    file = "kaf/kaf_watashi_ronri.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_yakoubazu_nite"
+    file = "kaf/kaf_yakoubazu_nite.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_yomadoi_ko"
+    file = "kaf/kaf_yomadoi_ko.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "kaf_yoru_ga_furiyamu_mae_ni"
+    file = "kaf/kaf_yoru_ga_furiyamu_mae_ni.ogg"
+    volume = 0.65
+}
+

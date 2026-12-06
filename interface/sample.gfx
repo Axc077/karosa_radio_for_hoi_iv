@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "sample"
+		texturefile = "gfx/interface/topbar/musicplayer/sample.dds"
+		noOfFrames = 2
+	}
+}

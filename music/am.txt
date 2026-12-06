@@ -1,0 +1,283 @@
+music_station = "kr_am"
+
+music = {
+    song = "am_abracadabra"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_angles"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_ave_mujica"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_a_song_of_romance"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_a_song_of_romance_pt_2"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_baddy_baddy"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_black_birthday"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_choir_s_choir"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_cover_ankokutengoku"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_cover_daten"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_cover_kings"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_crucifix_x"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_divine"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_ether"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_futatsu_no_tsuki"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_georgette_me_georgette_you"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_imprisoned_xii"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_in_your_blue_eyes"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_kamisama_baka"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_kami_no_na_wo"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_kao"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_kill_kiss"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_masquerade_rhapsody_request"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_slash_the_way"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_sophie"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_sora_no_musica"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_subarashiki"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_symbol_i"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_symbol_ii"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_symbol_iii"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_symbol_iv"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_the_whole_blue_world"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_ex_crychic_haruhikage"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_ex_sumimi_here_the_world"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "am_ex_sumimi_sweet_escape"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+

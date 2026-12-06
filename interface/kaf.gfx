@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "kaf_cover"
+		texturefile = "gfx/interface/topbar/musicplayer/kaf.dds"
+		noOfFrames = 2
+	}
+}

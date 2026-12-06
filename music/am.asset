@@ -1,0 +1,211 @@
+music = {
+    name = "am_abracadabra"
+    file = "am/am_abracadabra.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_angles"
+    file = "am/am_angles.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_ave_mujica"
+    file = "am/am_ave_mujica.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_a_song_of_romance"
+    file = "am/am_a_song_of_romance.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_a_song_of_romance_pt_2"
+    file = "am/am_a_song_of_romance_pt_2.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_baddy_baddy"
+    file = "am/am_baddy_baddy.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_black_birthday"
+    file = "am/am_black_birthday.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_choir_s_choir"
+    file = "am/am_choir_s_choir.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_cover_ankokutengoku"
+    file = "am/am_cover_ankokutengoku.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_cover_daten"
+    file = "am/am_cover_daten.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_cover_kings"
+    file = "am/am_cover_kings.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_crucifix_x"
+    file = "am/am_crucifix_x.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_divine"
+    file = "am/am_divine.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_ether"
+    file = "am/am_ether.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_futatsu_no_tsuki"
+    file = "am/am_futatsu_no_tsuki.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_georgette_me_georgette_you"
+    file = "am/am_georgette_me_georgette_you.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_imprisoned_xii"
+    file = "am/am_imprisoned_xii.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_in_your_blue_eyes"
+    file = "am/am_in_your_blue_eyes.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_kamisama_baka"
+    file = "am/am_kamisama_baka.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_kami_no_na_wo"
+    file = "am/am_kami_no_na_wo.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_kao"
+    file = "am/am_kao.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_kill_kiss"
+    file = "am/am_kill_kiss.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_masquerade_rhapsody_request"
+    file = "am/am_masquerade_rhapsody_request.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_slash_the_way"
+    file = "am/am_slash_the_way.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_sophie"
+    file = "am/am_sophie.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_sora_no_musica"
+    file = "am/am_sora_no_musica.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_subarashiki"
+    file = "am/am_subarashiki.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_symbol_i"
+    file = "am/am_symbol_i.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_symbol_ii"
+    file = "am/am_symbol_ii.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_symbol_iii"
+    file = "am/am_symbol_iii.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_symbol_iv"
+    file = "am/am_symbol_iv.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_the_whole_blue_world"
+    file = "am/am_the_whole_blue_world.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_ex_crychic_haruhikage"
+    file = "am/am_ex_crychic_haruhikage.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_ex_sumimi_here_the_world"
+    file = "am/am_ex_sumimi_here_the_world.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "am_ex_sumimi_sweet_escape"
+    file = "am/am_ex_sumimi_sweet_escape.ogg"
+    volume = 0.65
+}
+
+

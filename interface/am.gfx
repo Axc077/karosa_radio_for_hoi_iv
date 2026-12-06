@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "am_cover"
+		texturefile = "gfx/interface/topbar/musicplayer/am.dds"
+		noOfFrames = 2
+	}
+}

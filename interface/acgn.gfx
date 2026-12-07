@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "acgn_cover"
+		texturefile = "gfx/interface/topbar/musicplayer/acgn.dds"
+		noOfFrames = 2
+	}
+}

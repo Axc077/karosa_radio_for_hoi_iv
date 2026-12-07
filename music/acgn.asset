@@ -1,0 +1,192 @@
+music = {
+    name = "acgn_aliez"
+    file = "acgn/acgn_aliez.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_anata_ga_ita_mori"
+    file = "acgn/acgn_anata_ga_ita_mori.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_avid"
+    file = "acgn/acgn_avid.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_erica_no_urei"
+    file = "acgn/acgn_erica_no_urei.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_god_knows"
+    file = "acgn/acgn_god_knows.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_gravity_wall"
+    file = "acgn/acgn_gravity_wall.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_hakusen"
+    file = "acgn/acgn_hakusen.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_imaginary_future"
+    file = "acgn/acgn_imaginary_future.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_irony"
+    file = "acgn/acgn_irony.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_kataomoi"
+    file = "acgn/acgn_kataomoi.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_kyiku_memory"
+    file = "acgn/acgn_kyiku_memory.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_mea_henceforth"
+    file = "acgn/acgn_mea_henceforth.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_mea_my_dearest"
+    file = "acgn/acgn_mea_my_dearest.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_na2sio3_kafu_tsugihagi_staccato"
+    file = "acgn/acgn_na2sio3_kafu_tsugihagi_staccato.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_operation_blade"
+    file = "acgn/acgn_operation_blade.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_paradox_in_the_mirror"
+    file = "acgn/acgn_paradox_in_the_mirror.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_ref_rain"
+    file = "acgn/acgn_ref_rain.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_ren_ainou"
+    file = "acgn/acgn_ren_ainou.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_senbonzakura"
+    file = "acgn/acgn_senbonzakura.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_sh0ut"
+    file = "acgn/acgn_sh0ut.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_shuusoku"
+    file = "acgn/acgn_shuusoku.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_soutenkanojo"
+    file = "acgn/acgn_soutenkanojo.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_tenseirinko_cover"
+    file = "acgn/acgn_tenseirinko_cover.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_tokekirenai_haikei"
+    file = "acgn/acgn_tokekirenai_haikei.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_twilight"
+    file = "acgn/acgn_twilight.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_unicornphantom_dujue"
+    file = "acgn/acgn_unicornphantom_dujue.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_unicornphantom_manbu"
+    file = "acgn/acgn_unicornphantom_manbu.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_unicornphantom_seishi_no_eki"
+    file = "acgn/acgn_unicornphantom_seishi_no_eki.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_wenyi_b_yiyudeliyou_2025remix"
+    file = "acgn/acgn_wenyi_b_yiyudeliyou_2025remix.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_world_etude"
+    file = "acgn/acgn_world_etude.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_xm111"
+    file = "acgn/acgn_xm111.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "acgn_yangchun_shieryue"
+    file = "acgn/acgn_yangchun_shieryue.ogg"
+    volume = 0.65
+}
+

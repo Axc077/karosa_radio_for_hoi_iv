@@ -4,11 +4,10 @@ Karosa Radio is a personal, hand-picked radio mod for Hearts of Iron IV. It adds
 
 ## Features
 
-- **Two stations, 87 tracks**: 35 for Ave Mujica and 52 for Kaf.
-- **Curated, not random**: each station has a distinct identity, its own cover art, and its own faceplate.
-- **Covers included**: cover versions are marked `(COVER)`, matching the localisation files.
-- **Localized titles**: track names use the standard Hearts of Iron IV localisation system, with files for English, Japanese, Simplified Chinese, and seven other languages.
-- **No gameplay changes**: the mod only adds music stations and their interface entries.
+- **Curated**: each station has a distinct identity.
+- **Cover songs marked**: cover versions are marked `(COVER)`, matching the localisation files.
+- **Localisation**: some of included songs are translated.
+- **Ironman friendly**: the mod only adds music stations and their interface entries.
 
 ## Stations
 
@@ -28,6 +27,3 @@ constructing...
 ## Credits
 
 All songs, cover versions, characters, and artwork belong to their original artists and rights holders. Karosa Radio is a non-commercial fan project for personal use and claims no ownership over any included music. If you enjoy a track, please support its official release.
-
-
-(AIGC contained)

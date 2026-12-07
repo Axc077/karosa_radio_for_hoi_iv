@@ -1,0 +1,257 @@
+music_station = "kr_acgn"
+
+music = {
+    song = "acgn_aliez"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_anata_ga_ita_mori"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_avid"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_erica_no_urei"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_god_knows"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_gravity_wall"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_hakusen"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_imaginary_future"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_irony"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_kataomoi"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_kyiku_memory"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_mea_henceforth"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_mea_my_dearest"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_na2sio3_kafu_tsugihagi_staccato"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_operation_blade"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_paradox_in_the_mirror"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_ref_rain"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_ren_ainou"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_senbonzakura"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_sh0ut"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_shuusoku"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_soutenkanojo"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_tenseirinko_cover"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_tokekirenai_haikei"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_twilight"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_unicornphantom_dujue"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_unicornphantom_manbu"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_unicornphantom_seishi_no_eki"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_wenyi_b_yiyudeliyou_2025remix"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_world_etude"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_xm111"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "acgn_yangchun_shieryue"
+    
+    chance = {
+        factor = 1
+    }
+}

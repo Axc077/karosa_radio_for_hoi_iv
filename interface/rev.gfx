@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "rev_cover"
+		texturefile = "gfx/interface/topbar/musicplayer/rev.dds"
+		noOfFrames = 2
+	}
+}

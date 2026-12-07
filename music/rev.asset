@@ -1,0 +1,162 @@
+music = {
+    name = "rev_bella_ciao"
+    file = "rev/rev_bella_ciao.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_belorussia"
+    file = "rev/rev_belorussia.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_bez_kpk_nye_knr"
+    file = "rev/rev_bez_kpk_nye_knr.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_dahai_hangxing_kao_duoshou"
+    file = "rev/rev_dahai_hangxing_kao_duoshou.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_de_auferstanden_aus_ruinen"
+    file = "rev/rev_de_auferstanden_aus_ruinen.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_gangtiehongliu"
+    file = "rev/rev_gangtiehongliu.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_gechang_zuguo"
+    file = "rev/rev_gechang_zuguo.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_gimn_knr"
+    file = "rev/rev_gimn_knr.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_gimn_sssr"
+    file = "rev/rev_gimn_sssr.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_i_vnov_prodolzhayetsya_boy"
+    file = "rev/rev_i_vnov_prodolzhayetsya_boy.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_kokorosawagu_seishun_no_uta"
+    file = "rev/rev_kokorosawagu_seishun_no_uta.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_lied_der_unruhevollen"
+    file = "rev/rev_lied_der_unruhevollen.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_my_armiya_naroda"
+    file = "rev/rev_my_armiya_naroda.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_ogonyok"
+    file = "rev/rev_ogonyok.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_pesnya_o_revozhnoy_molodosti"
+    file = "rev/rev_pesnya_o_revozhnoy_molodosti.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_pesnya_zashitnikov_moskvy"
+    file = "rev/rev_pesnya_zashitnikov_moskvy.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_pla"
+    file = "rev/rev_pla.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_podmoskovhyye_vechera"
+    file = "rev/rev_podmoskovhyye_vechera.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_polyushka"
+    file = "rev/rev_polyushka.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_proshyaniye_slavyanki"
+    file = "rev/rev_proshyaniye_slavyanki.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_qiangjun_zhan_ge"
+    file = "rev/rev_qiangjun_zhan_ge.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_red_east"
+    file = "rev/rev_red_east.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_slava_vperyodsmotryashyemu"
+    file = "rev/rev_slava_vperyodsmotryashyemu.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_svyashyennaya_voyna"
+    file = "rev/rev_svyashyennaya_voyna.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_varshavyanka"
+    file = "rev/rev_varshavyanka.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_varshavyanka_jp"
+    file = "rev/rev_varshavyanka_jp.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "rev_wuren_zhisheng"
+    file = "rev/rev_wuren_zhisheng.ogg"
+    volume = 0.65
+}
+

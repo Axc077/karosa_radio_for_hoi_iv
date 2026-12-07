@@ -1,0 +1,217 @@
+music_station = "kr_rev"
+
+music = {
+    song = "rev_bella_ciao"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_belorussia"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_bez_kpk_nye_knr"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_dahai_hangxing_kao_duoshou"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_de_auferstanden_aus_ruinen"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_gangtiehongliu"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_gechang_zuguo"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_gimn_knr"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_gimn_sssr"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_i_vnov_prodolzhayetsya_boy"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_kokorosawagu_seishun_no_uta"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_lied_der_unruhevollen"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_my_armiya_naroda"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_ogonyok"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_pesnya_o_revozhnoy_molodosti"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_pesnya_zashitnikov_moskvy"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_pla"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_podmoskovhyye_vechera"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_polyushka"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_proshyaniye_slavyanki"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_qiangjun_zhan_ge"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_red_east"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_slava_vperyodsmotryashyemu"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_svyashyennaya_voyna"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_varshavyanka"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_varshavyanka_jp"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "rev_wuren_zhisheng"
+    
+    chance = {
+        factor = 1
+    }
+}

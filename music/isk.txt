@@ -1,0 +1,209 @@
+music_station = "kr_isk"
+
+music = {
+    song = "isk_arcadia"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_connect"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_duvet"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_god_knows"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_hydrangea"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_in_the_journey"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_inochi_no_namae"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_iroha_ni_sakite"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_isekai_no_housekidan"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_kaku_utsukushiki_zouka"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_kasumi_ga_tsuite_kuru"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_katachi_naki_mono"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_kimi_shoushitsu_sekai"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_kurenazumu_yakusoku"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_mitsugetsu_un_deux_trois"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_monokatari_no_waltz"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_paranoia"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_quiz"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_sekai_no_hakoniwa"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_shin_en"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_sirius_no_shinzou"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_tomedo_naki_hakujou"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_tori_no_uta"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_vertigo"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_why_or_why_not"
+    
+    chance = {
+        factor = 1
+    }
+}
+
+music = {
+    song = "isk_yuki_no_hana"
+    
+    chance = {
+        factor = 1
+    }
+}

@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "isk_cover"
+		texturefile = "gfx/interface/topbar/musicplayer/isk.dds"
+		noOfFrames = 2
+	}
+}

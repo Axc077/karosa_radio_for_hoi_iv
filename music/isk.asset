@@ -1,0 +1,156 @@
+music = {
+    name = "isk_arcadia"
+    file = "isk/isk_arcadia.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_connect"
+    file = "isk/isk_connect.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_duvet"
+    file = "isk/isk_duvet.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_god_knows"
+    file = "isk/isk_god_knows.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_hydrangea"
+    file = "isk/isk_hydrangea.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_in_the_journey"
+    file = "isk/isk_in_the_journey.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_inochi_no_namae"
+    file = "isk/isk_inochi_no_namae.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_iroha_ni_sakite"
+    file = "isk/isk_iroha_ni_sakite.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_isekai_no_housekidan"
+    file = "isk/isk_isekai_no_housekidan.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_kaku_utsukushiki_zouka"
+    file = "isk/isk_kaku_utsukushiki_zouka.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_kasumi_ga_tsuite_kuru"
+    file = "isk/isk_kasumi_ga_tsuite_kuru.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_katachi_naki_mono"
+    file = "isk/isk_katachi_naki_mono.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_kimi_shoushitsu_sekai"
+    file = "isk/isk_kimi_shoushitsu_sekai.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_kurenazumu_yakusoku"
+    file = "isk/isk_kurenazumu_yakusoku.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_mitsugetsu_un_deux_trois"
+    file = "isk/isk_mitsugetsu_un_deux_trois.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_monokatari_no_waltz"
+    file = "isk/isk_monokatari_no_waltz.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_paranoia"
+    file = "isk/isk_paranoia.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_quiz"
+    file = "isk/isk_quiz.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_sekai_no_hakoniwa"
+    file = "isk/isk_sekai_no_hakoniwa.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_shin_en"
+    file = "isk/isk_shin_en.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_sirius_no_shinzou"
+    file = "isk/isk_sirius_no_shinzou.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_tomedo_naki_hakujou"
+    file = "isk/isk_tomedo_naki_hakujou.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_tori_no_uta"
+    file = "isk/isk_tori_no_uta.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_vertigo"
+    file = "isk/isk_vertigo.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_why_or_why_not"
+    file = "isk/isk_why_or_why_not.ogg"
+    volume = 0.65
+}
+
+music = {
+    name = "isk_yuki_no_hana"
+    file = "isk/isk_yuki_no_hana.ogg"
+    volume = 0.65
+}
+
